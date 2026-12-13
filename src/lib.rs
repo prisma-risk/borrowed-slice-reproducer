@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
-// Copyright (c) 2026 Prisma Risk
+// Copyright (c) 2026 PrismaRisk Inc.
 
 //! A standalone reproducer for an ownership-induced split in a replicated state machine.
 //!

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
-// Copyright (c) 2026 Prisma Risk
+// Copyright (c) 2026 PrismaRisk Inc.
 
 //! Prints, for each pricing, what two replicas decide about the same committed read at every budget.
 //!

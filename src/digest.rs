@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
-// Copyright (c) 2026 Prisma Risk
+// Copyright (c) 2026 PrismaRisk Inc.
 
 //! A stable 64-bit FNV-1a digest. `std`'s default hasher is seeded per process, so it cannot compare state across replicas.
 
