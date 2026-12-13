@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
-// Copyright (c) 2026 Prisma Risk
+// Copyright (c) 2026 PrismaRisk Inc.
 
 //! Two replicas apply the same committed log. One has room to keep every row in memory; the other is under memory pressure and has released the row the last command reads.
 //!
